@@ -66,3 +66,12 @@ adb install -r app-release.apk
 ```
 
 Or copy the APK to a USB stick and open it on the TV.
+
+## Releases
+
+`.github/workflows/release-apk.yml` runs the unit tests and builds the APK on
+every push to `main` and every pull request. Pushing a `v*` tag also publishes
+a GitHub Release with the APK and its SHA-256.
+
+It reads these repository secrets: `AUREOLE_SERVER_URL`, `KEYSTORE_BASE64`,
+`KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`.
