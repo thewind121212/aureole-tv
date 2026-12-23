@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aureole TV</string>
+
+    <!-- Navigation (Vietnamese only) -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_movies">Phim lẻ</string>
+    <string name="nav_shows">Phim bộ</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="nav_refresh">Làm mới</string>
+
+    <!-- Home rows -->
+    <string name="row_continue">Tiếp tục xem</string>
+    <string name="row_recommended">Gợi ý cho bạn</string>
+    <string name="row_movies">Phim lẻ mới nhất</string>
+    <string name="row_shows">Phim bộ trên máy chủ</string>
+    <string name="row_vietnamese">Phim Việt Nam</string>
+    <string name="row_top_rated">Đánh giá cao</string>
+    <string name="row_similar">Có thể bạn thích</string>
+
+    <!-- Filters -->
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_newest">Mới nhất</string>
+    <string name="filter_top_rated">Điểm cao</string>
+    <string name="filter_az">A – Z</string>
+    <string name="filter_vietnamese">Phim Việt</string>
+
+    <!-- Actions -->
+    <string name="action_play">Phát ngay</string>
+    <string name="action_resume">Tiếp tục xem</string>
+    <string name="action_details">Chi tiết</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_search">Tìm kiếm</string>
+    <string name="action_refresh">Làm mới</string>
+    <string name="action_skip_intro">Bỏ qua mở đầu</string>
+    <string name="action_next_episode">Tập tiếp theo</string>
+    <string name="action_prev_episode">Tập trước</string>
+
+    <!-- Sign in -->
+    <string name="login_title">Đăng nhập Aureole</string>
+    <string name="login_subtitle">Nhập địa chỉ máy chủ và tên tài khoản hoặc email để nhận mã 6 số.</string>
+    <string name="login_server_hint">Địa chỉ máy chủ (VD: https://aureole.example.com)</string>
+    <string name="login_user_hint">Tên đăng nhập hoặc email</string>
+    <string name="login_code_hint">Mã xác thực 6 số từ email</string>
+    <string name="login_send_code">Gửi mã đăng nhập</string>
+    <string name="login_sending">Đang gửi mã…</string>
+    <string name="login_submit">Đăng nhập</string>
+    <string name="login_signing_in">Đang đăng nhập…</string>
+    <string name="login_code_sent">Đã gửi mã 6 số vào email tài khoản của bạn.</string>
+    <string name="login_resend">Gửi lại mã</string>
+
+    <!-- Detail -->
+    <string name="detail_seasons">Mùa %1$d</string>
+    <string name="detail_episode_count">%1$d tập</string>
+    <string name="detail_season_count">%1$d mùa</string>
+    <string name="detail_minutes">%1$d phút</string>
+    <string name="detail_no_overview">Chưa có mô tả cho phim này.</string>
+    <string name="detail_episodes_heading">Danh sách tập</string>
+
+    <!-- Player & tracks -->
+    <string name="player_play">Tiếp tục phát</string>
+    <string name="player_pause">Tạm dừng</string>
+    <string name="player_stop">Dừng phát</string>
+    <string name="player_rewind_10">Tua lùi 10 giây</string>
+    <string name="player_forward_10">Tua tới 10 giây</string>
+    <string name="player_scrub_hint">Trái / Phải để tua</string>
+    <string name="player_scrub_confirm">OK để xem từ đây · Back để hủy</string>
+    <string name="player_audio">Âm thanh</string>
+    <string name="player_subtitles">Phụ đề</string>
+    <string name="player_quality">Chất lượng</string>
+    <string name="player_episodes">Danh sách tập</string>
+    <string name="player_sub_off">Tắt phụ đề</string>
+    <string name="player_no_audio">Không có thông tin kênh tiếng</string>
+    <string name="player_no_subs">Phim này chưa có phụ đề văn bản</string>
+    <string name="player_quality_auto">Tự động</string>
+    <string name="player_quality_original">Gốc (Direct Play)</string>
+    <string name="player_quality_1080p">1080p Full HD (8 Mbps)</string>
+    <string name="player_quality_720p">720p HD (4 Mbps · Nhẹ máy)</string>
+    <string name="player_quality_480p">480p (1.2 Mbps · Rất nhẹ)</string>
+    <string name="player_direct_badge">Trực tiếp</string>
+    <string name="player_hls_badge">Chuyển mã</string>
+    <string name="player_remux_badge">Remux</string>
+    <string name="player_fallback_h264">TV không giải mã được bản gốc, chuyển sang luồng H.264 nhẹ hơn…</string>
+    <string name="player_error_title">Không thể phát phim</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt &amp; Ngôn ngữ phát</string>
+    <string name="settings_account">Tài khoản</string>
+    <string name="settings_server">Máy chủ</string>
+    <string name="settings_audio_lang">Ngôn ngữ âm thanh ưu tiên</string>
+    <string name="settings_sub_lang">Ngôn ngữ phụ đề ưu tiên</string>
+    <string name="settings_quality">Chất lượng mặc định (cho TV yếu)</string>
+    <string name="settings_sign_out">Đăng xuất</string>
+    <string name="settings_saved">Đã lưu tùy chọn</string>
+
+    <!-- States -->
+    <string name="state_loading">Đang tải</string>
+    <string name="state_empty_movies">Chưa có phim lẻ nào trong thư viện.</string>
+    <string name="state_empty_shows">Chưa có phim bộ nào trong thư viện.</string>
+    <string name="state_empty_library">Thư viện đang trống.</string>
+    <string name="state_error_generic">Không thể kết nối tới máy chủ Aureole.</string>
+</resources>

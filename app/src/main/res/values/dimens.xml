@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TV Overscan Safe Zones (960x540dp baseline; 2x on 1080p) -->
+    <dimen name="tv_overscan_h">40dp</dimen>
+    <!-- Grid padding offset by 4dp to compensate for card focus-frame padding -->
+    <dimen name="tv_overscan_grid_h">36dp</dimen>
+    <dimen name="tv_overscan_v">24dp</dimen>
+
+    <!-- 10-Foot Typography Scale (floor: 11.5sp badges / 12.5sp captions) -->
+    <dimen name="text_badge">11.5sp</dimen>
+    <dimen name="text_caption">12.5sp</dimen>
+    <dimen name="text_body_sm">13sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_title_sm">15.5sp</dimen>
+    <dimen name="text_title">18sp</dimen>
+    <dimen name="text_headline">21sp</dimen>
+    <dimen name="text_hero">25sp</dimen>
+    <dimen name="seek_preview_width">240dp</dimen>
+    <dimen name="seek_preview_radius">10dp</dimen>
+</resources>

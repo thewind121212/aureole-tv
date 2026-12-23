@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Lucide ListVideo -->
+    <path
+        android:pathData="M12,12 L3,12 M16,6 L3,6 M12,18 L3,18"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,12.2 C16,11.6 16.65,11.25 17.15,11.55 L21.25,14.15 C21.72,14.45 21.72,15.15 21.25,15.45 L17.15,18.05 C16.65,18.35 16,18.0 16,17.4 Z" />
+</vector>

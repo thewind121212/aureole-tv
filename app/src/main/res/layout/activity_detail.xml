@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas">
+
+    <ImageView
+        android:id="@+id/backdropImage"
+        android:layout_width="match_parent"
+        android:layout_height="380dp"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="380dp"
+        android:background="@drawable/scrim_stage_left" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="380dp"
+        android:background="@drawable/scrim_stage_bottom" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contentGrid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/tv_overscan_h"
+        android:paddingEnd="@dimen/tv_overscan_h"
+        android:paddingBottom="36dp" />
+
+    <TextView
+        android:id="@+id/toastBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="@dimen/tv_overscan_v"
+        android:background="@drawable/bg_panel"
+        android:paddingStart="16dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</FrameLayout>
